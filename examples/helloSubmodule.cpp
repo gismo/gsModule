@@ -14,7 +14,7 @@
 //! [Include namespace]
 #include <gismo.h>
 
-#include <gsModule/gsClass.h>
+#include <gsModuleTemplate/gsClass.h>
 
 using namespace gismo;
 //! [Include namespace]

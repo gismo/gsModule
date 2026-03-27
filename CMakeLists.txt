@@ -1,11 +1,11 @@
 ######################################################################
-## CMakeLists.txt --- gsModule
+## CMakeLists.txt --- gsModuleTemplate
 ## This file is part of the G+Smo library.
 ##
 ######################################################################
 
-## gsModule module
-project(gsModule)
+## gsModuleTemplate module
+project(gsModuleTemplate)
 
 # Apply G+Smo config
 include(gsConfig)

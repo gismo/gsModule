@@ -1,4 +1,4 @@
-# gsModule
+# gsModuleTemplate
 This is a template repository for starting new submodules
 
 
@@ -13,7 +13,7 @@ This is a template repository for starting new submodules
 ## Introduction <a name="introduction"></a>
 - Download (Either with the flag or in the txt file; optionally with HASH tag)
 - Stored in optional/
-- Locally also possible (without using e.g. github.com/gismo/gsModule.git)
+- Locally also possible (without using e.g. github.com/gismo/gsModuleTemplate.git)
 - For having a github backup in github.com/gismo/ --> Contact gismo@inria.fr
 
 ## How to use the submodules <a name="paragraph1"></a>
