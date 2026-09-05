@@ -34,6 +34,9 @@ else()
   aux_cpp_directory        (${CMAKE_CURRENT_SOURCE_DIR} ${PROJECT_NAME}_CPP)
   aux_tmpl_header_directory(${CMAKE_CURRENT_SOURCE_DIR} ${PROJECT_NAME}_HPP)
 
+  # the runtime-module entry point (branch 1) must not end up in libgismo
+  list(REMOVE_ITEM ${PROJECT_NAME}_CPP ${CMAKE_CURRENT_SOURCE_DIR}/gsModuleTemplateEntry.cpp)
+
   if(NOT GISMO_BUILD_LIB)
     aux_instance_directory(${CMAKE_CURRENT_SOURCE_DIR} ${PROJECT_NAME}_INS)
     if(${PROJECT_NAME}_INS)
